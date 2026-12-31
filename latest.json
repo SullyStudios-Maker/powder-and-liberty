@@ -1,18 +1,15 @@
 {
- "version": "0.3.0",
+ "version": "0.3.1",
  "date": "2026-12-31",
  "notes": [
-  "The game now updates itself, so you only download it once.",
-  "Cannon shells burst and dig real craters. Solid shot skips and rolls.",
-  "You can see cannon shots fly, at close to their real speed.",
-  "Rain and blood drops, which never showed up before, now do."
+  "This is a test update. The main menu now says that it worked."
  ],
  "shell": 1,
  "pack": {
-  "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/game-0.3.0.br",
-  "size": 16836612,
-  "sha256": "8781685f9d933e86b282c815eac00bb8ad3f1b66e6b863afcafb0496e6a97395",
-  "raw": "48a13e67416cba09f3a557dd5d269219e1fd0bb152cf599b84e268f114b329b8"
+  "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/game-0.3.1.br",
+  "size": 16836658,
+  "sha256": "843c0cc3b4d8c39ee741a04915799616e85d8d7ffd6ea0cd12df7b8234a73592",
+  "raw": "7fdbed2effddd84337c0076551b1daa6a3be8d78492c770bf5a3a49693bca1d7"
  },
  "setup": {
   "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/PowderAndLiberty.exe",

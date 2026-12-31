@@ -1,4 +1,4 @@
-# Powder and Liberty
+# Powder and Liberty Beta
 
 A first-person shooter for Windows set in the American Revolution.
 

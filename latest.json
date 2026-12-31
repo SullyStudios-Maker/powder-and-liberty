@@ -1,19 +1,23 @@
 {
- "version": "0.3.1",
+ "version": "0.4.0",
  "date": "2026-12-31",
  "notes": [
-  "This is a test update. The main menu now says that it worked."
+  "All eight battlefields are about 60 percent larger, with new farms, fields, stone walls, woods, camps and more houses.",
+  "Pick your skin color in Your soldier. There are 12 to choose from, or use any color you like. Your hands match it.",
+  "The game draws the ground, walls and water with less work, so it should run better on slower computers.",
+  "The game is now called Powder and Liberty Beta, and the title no longer gets cut off.",
+  "Everyone needs this version to play online together."
  ],
  "shell": 1,
  "pack": {
-  "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/game-0.3.1.br",
-  "size": 16836658,
-  "sha256": "843c0cc3b4d8c39ee741a04915799616e85d8d7ffd6ea0cd12df7b8234a73592",
-  "raw": "7fdbed2effddd84337c0076551b1daa6a3be8d78492c770bf5a3a49693bca1d7"
+  "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/game-0.4.0.br",
+  "size": 16843870,
+  "sha256": "ed9866ea85e79affaad30f17e85b940b754ece950fbdd1a3bebba4a2de75fa22",
+  "raw": "7e12967683ec6437058959bdd9c94e4be8d1f4e97b920d6a92310bb880f009cc"
  },
  "setup": {
   "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/PowderAndLiberty.exe",
-  "size": 97699201,
-  "sha256": "b5f8762abe5426119e4f1b314c788fa0c069636a62300fb06e11c1c69c33d912"
+  "size": 97707208,
+  "sha256": "849ce0f130407f6b5c099bd50d2000ff29acf88743444001e9728d2a05901e8d"
  }
 }

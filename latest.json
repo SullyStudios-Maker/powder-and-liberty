@@ -2,7 +2,7 @@
  "version": "0.5.1",
  "date": "2027-01-01",
  "notes": [
-  "Small behind-the-scenes update. The game now sends an anonymous signal so we can count how many people are playing."
+  "Small behind-the-scenes update."
  ],
  "shell": 1,
  "pack": {

@@ -1,24 +1,19 @@
 {
- "version": "0.5.0",
+ "version": "0.5.1",
  "date": "2027-01-01",
  "notes": [
-  "Online games now start in a lobby: an army camp you can walk around with the other players.",
-  "The host presses M in the lobby to choose the battlefield and the game, then starts the battle for everyone.",
-  "After each battle everyone goes back to the lobby together.",
-  "Online is only players now, no bots. Survival is offline only.",
-  "Sides stay even when people choose between American and British.",
-  "Everyone needs this version to play online together."
+  "Small behind-the-scenes update. The game now sends an anonymous signal so we can count how many people are playing."
  ],
  "shell": 1,
  "pack": {
-  "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/game-0.5.0.br",
-  "size": 16846784,
-  "sha256": "0c712ee04891e2b37d14a1b920028598931bd5a13934e27b179ac164fa299635",
-  "raw": "b9faa76e0fde0542c1fc55321992c67eddde092dffa09ea678d1cc2e4afd1a74"
+  "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/game-0.5.1.br",
+  "size": 16847197,
+  "sha256": "9780cee6ff3b09d97610ea0ada334aeb75bfcdc6fa4fe7161cbef4d9063dd65c",
+  "raw": "a6c1faf28d62089314005f7a758f33ca89551e6e298bc4b1c19a4d34256782bc"
  },
  "setup": {
   "url": "https://sullystudios-maker.github.io/powder-and-liberty/files/PowderAndLiberty.exe",
-  "size": 97706039,
-  "sha256": "ad578c3a9c7e495e950993456a67fd9bda8742a48d4edc61836cbbbd8c7a7336"
+  "size": 97700934,
+  "sha256": "4c4585a12aa0cc2190b77a4124251cdc6d109640589db5972fbcc753d3637661"
  }
 }
